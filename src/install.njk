@@ -1,8 +1,8 @@
 ---
 layout: base.njk
 title: OKPanel | Installation Guide
-description: Install OKPanel on a fresh Ubuntu 22.04 or 24.04 server with a single command. Step-by-step guide covering requirements, the one-line installer, and first login.
-keywords: install okpanel, okpanel installation, ubuntu control panel install, okpanel setup guide
+description: Install OKPanel on a fresh Ubuntu, Debian, or AlmaLinux server with a single command. Step-by-step guide covering requirements, the one-line installer, and first login.
+keywords: install okpanel, okpanel installation, ubuntu control panel install, debian control panel install, almalinux control panel install, okpanel setup guide
 permalink: "/install/"
 navBase: "/"
 ctaHref: "/install/"
@@ -10,7 +10,7 @@ pageHead: |
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://okpanel.org/install/" />
   <meta property="og:title" content="OKPanel Installation Guide" />
-  <meta property="og:description" content="Install OKPanel on a fresh Ubuntu 22.04 or 24.04 server with a single command." />
+  <meta property="og:description" content="Install OKPanel on a fresh Ubuntu, Debian, or AlmaLinux server with a single command." />
 pageScripts: |
   <script>
     document.querySelectorAll('.copy-btn').forEach(button => {
@@ -42,7 +42,7 @@ pageScripts: |
       Up and running in <span class="bg-gradient-to-r from-indigo-600 to-sky-500 bg-clip-text text-transparent">minutes.</span>
     </h1>
     <p class="text-lg text-slate-500 leading-relaxed max-w-2xl mx-auto">
-      OKPanel installs with a single command on a fresh Ubuntu server. The script sets up
+      OKPanel installs with a single command on a fresh Ubuntu, Debian, or AlmaLinux server. The script sets up
       Nginx, PHP, MariaDB, phpMyAdmin, SSL, and the panel itself &mdash; no manual configuration.
     </p>
   </div>
@@ -59,8 +59,8 @@ pageScripts: |
         <div class="flex gap-4 bg-slate-50 border border-slate-200 rounded-xl p-5">
           <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-600 shrink-0 mt-0.5"><polyline points="20 6 9 17 4 12"/></svg>
           <div>
-            <h3 class="font-bold text-slate-900 mb-1">Ubuntu 22.04 or 24.04</h3>
-            <p class="text-slate-500 text-sm leading-relaxed">A 64-bit (amd64 or arm64) server. Other distros aren't supported yet.</p>
+            <h3 class="font-bold text-slate-900 mb-1">Ubuntu, Debian, or AlmaLinux</h3>
+            <p class="text-slate-500 text-sm leading-relaxed">Ubuntu 22.04, 24.04 or 26.04, Debian 12 or 13, or AlmaLinux 8, 9 or 10 on a 64-bit x86 (amd64) server. ARM is not supported. AlmaLinux needs the standard x86_64 build on a CPU with AVX2 (x86-64-v3).</p>
           </div>
         </div>
         <div class="flex gap-4 bg-slate-50 border border-slate-200 rounded-xl p-5">
